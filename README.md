@@ -1,16 +1,16 @@
-## Hi there 👋
-
-<!--
-**GabrielRMiranda/GabrielRMiranda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Gabriel Rios Miranda
+ 
+Engenheiro de Software com foco em back-end. Desenvolvo APIs REST, integrações entre sistemas e automação de processos para aplicações web.
+ 
+No dia a dia, trabalho com integrações entre plataformas corporativas e ERPs (TOTVS Datasul, Protheus e RM), consumo de APIs externas e dashboards em JavaScript.
+ 
+### Stack
+ 
+**Back-end:** Node.js · TypeScript · JavaScript · APIs REST
+**Banco de dados:** PostgreSQL · SQL
+**Ferramentas:** Git · Docker · TOTVS Fluig
+ 
+### Contato
+ 
+[LinkedIn](https://www.linkedin.com/in/gabrielriosmiranda) · [E-mail](mailto:gabrielriosmiranda1@gmail.com) · Toledo, PR, Brasil
+ 
